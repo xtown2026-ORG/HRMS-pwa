@@ -1,0 +1,11 @@
+# HRMS Client wiring
+- Add routes pointing to these pages in `App.jsx` (inside protected area):
+  - `/hrms/dashboard` -> `HrmsDashboard`
+  - `/hrms/attendance` -> `AttendanceSummary`
+  - `/hrms/leaves` -> `LeaveBalance`
+  - `/hrms/payroll` -> `PayrollRuns`
+  - `/hrms/expenses` -> `Expenses`
+  - `/hrms/documents` -> `Documents`
+  - `/hrms/performance` -> `Performance`
+- API base: all pages call `/api/hrms/...` endpoints from the server.
+- Uses React Query; ensure provider already at app root.

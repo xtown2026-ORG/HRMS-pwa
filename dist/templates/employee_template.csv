@@ -1,0 +1,3 @@
+Employee Code,Full Name,Surname,Email,Phone,Designation,Department,Unit,Shift Time,Aadhar Number,Emergency Contact,Blood Group,Joining Date(YYYY-MM-DD),Status(Active/Inactive)
+EMP-001,Amit,Kumar,amit@company.com,9876543210,Mechanical Engineer,Production,Main Unit,General Shift,1234-5678-9012,9123456789,O+,2024-01-01,Active
+EMP-002,Sunita,Sharma,sunita@company.com,9876543211,HR Executive,Human Resources,Main Unit,Night Shift,2234-5678-9012,9123456780,B-,2024-02-15,Active
